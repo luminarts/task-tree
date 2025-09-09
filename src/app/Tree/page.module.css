@@ -1,0 +1,11 @@
+#wrapperDiv {
+    position:absolute;
+    background-color: green;
+    border: 1px solid gray;
+}
+
+#headerDiv {
+    padding: 10px;
+    cursor: move;
+    background-color: orange;
+}
